@@ -1,7 +1,7 @@
 theme = "catppuccin-mocha.conf"
 font-family = "JetBrainsMono Nerd Font"
 font-style = "SemiBold"
-font-size = 22
+font-size = 20
 
 # background-opacity = 0.9
 # background-blur = true

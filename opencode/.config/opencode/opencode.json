@@ -1,20 +1,14 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "provider": {
+  "providers": {
     "llamaswap": {
-      "npm": "@ai-sdk/openai-compatible",
+      "package": "@ai-sdk/openai-compatible",
       "name": "ki-biblio",
-      "options": {
+      "settings": {
         "baseURL": "http://ki-biblio.biblio.etc.tu-bs.de:11434/v1"
       },
       "models": {
-        "gemma-4-31B-it:Q4QAT": { "name": "gemma-4-31B-it:Q4QAT" },
-        "North-Mini-Code-1.0:Q6": { "name": "North-Mini-Code-1.0:Q6" },
-        "Qwen/Qwen3.6-27B-FP8": {
-          "name": "vllm/Qwen/Qwen3.6-27B-FP8",
-          "options": { "temperature": 0.6 }
-        },
-        "DeepSeek-V4-Flash": { "name": "vllm/DeepSeek-V4-Flash" }
+        "GLM-5.3-Flash": { "name": "GLM-5.3-Flash" }
       }
     }
   }
